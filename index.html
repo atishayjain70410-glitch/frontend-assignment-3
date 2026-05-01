@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-section">
+<div class="avatar">AJ</div>
+                <h3>Atishay Jain</h3>
+                <p class="student-id">ID: 12345678</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">Dashboard</a>
+                <a href="#" class="nav-item">Courses</a>
+                <a href="#" class="nav-item">Assignments</a>
+                <a href="#" class="nav-item">Grades</a>
+                <a href="#" class="nav-item">Schedule</a>
+                <a href="#" class="nav-item">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h1>Student Dashboard</h1>
+                <div class="datetime" id="datetime"></div>
+            </header>
+
+            <!-- Stats Cards -->
+            <section class="stats">
+                <div class="stat-card">
+                    <h4>Current GPA</h4>
+                    <p class="stat-value">3.75</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Courses</h4>
+                    <p class="stat-value">5</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Assignments Due</h4>
+                    <p class="stat-value">3</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Completed</h4>
+                    <p class="stat-value">12</p>
+                </div>
+            </section>
+
+            <!-- Content Grid -->
+            <div class="content-grid">
+                <!-- Courses Section -->
+                <section class="courses-section">
+                    <h2>My Courses</h2>
+                    <div class="course-list">
+                        <div class="course-card">
+                            <h4>Introduction to Computer Science</h4>
+                            <p>CS101 • Prof. Johnson</p>
+                            <span class="course-status">In Progress</span>
+                        </div>
+                        <div class="course-card">
+                            <h4>Data Structures</h4>
+                            <p>CS201 • Prof. Williams</p>
+                            <span class="course-status">In Progress</span>
+                        </div>
+                        <div class="course-card">
+                            <h4>Calculus II</h4>
+                            <p>MATH202 • Prof. Davis</p>
+                            <span class="course-status">In Progress</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Assignments Section -->
+                <section class="assignments-section">
+                    <h2>Upcoming Assignments</h2>
+                    <div class="assignment-list">
+                        <div class="assignment-item">
+                            <div>
+                                <h4>Data Structures Quiz</h4>
+                                <p>CS201 • Due: Dec 15, 2024</p>
+                            </div>
+                            <span class="priority high">High</span>
+                        </div>
+                        <div class="assignment-item">
+                            <div>
+                                <h4>Calculus Problem Set</h4>
+                                <p>MATH202 • Due: Dec 18, 2024</p>
+                            </div>
+                            <span class="priority medium">Medium</span>
+                        </div>
+                        <div class="assignment-item">
+                            <div>
+                                <h4>Programming Project</h4>
+                                <p>CS101 • Due: Dec 20, 2024</p>
+                            </div>
+                            <span class="priority low">Low</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
